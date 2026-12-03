@@ -22,7 +22,7 @@
 |---|---|---|---|
 | 默认生图模型 `gt-image-2.6-flare` 发色偏深、痣一半概率放反 | 便宜模型对长结构化提示词执行差 | 选 Seedream 5.5 A | 设定图首选 `doubao-seedream-5-5`；MJ 不适合三栏图（[assets-and-runninghub.md](references/assets-and-runninghub.md)） |
 | 低清样片想用升清工具 | — | 不用升清，本人自己用高画质重抽 | 打样一律 480p，定稿由本人高画质重抽 |
-| 声音想用本人克隆的 `vv` 音色 | — | 未经同意不用作 AI 人设的声音 | 只用平台音色；本项目最终没做音色参考，6 段靠【声线】文字也像同一个人 |
+| 声音想用真人的克隆音色 | — | 未经同意不用作 AI 人设的声音 | 只用平台音色；本项目最终没做音色参考，6 段靠【声线】文字也像同一个人 |
 | RunningHub 上传没有直传接口 | `canvas_media_upload` 只给一个网页链接 | — | 用 Claude in Chrome 打开链接 → `file_upload` 传文件；单次 ≤10 MB，大图先转 JPG；链接约 15 分钟失效（[assets-and-runninghub.md](references/assets-and-runninghub.md)） |
 | RunningHub 接口偶发限流/超时 | 平台限流 | — | 查状态、跑节点遇到限流**等几秒重试**，不要当成失败重新建节点（重复扣费） |
 | 记忆点"发型 + 发色 + 痣"三个都上，怕堆特征 | — | 三个都要 | 痣同时是**镜像检测器**：痣换边 = 画面被翻转或换脸 |

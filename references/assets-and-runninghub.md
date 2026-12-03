@@ -40,7 +40,7 @@ python -X utf8 scripts/image_cloud.py generate --prompt-file <提示词文件> -
 
 ### 音色样本（可选）
 
-`audio_cloud.py` 的 speech-2.8 用平台音色生成 8–15 秒样本，约 ¥0.11/次。**不要用声纹库里的 `vv`**（本人的克隆音色）。
+`audio_cloud.py` 的 speech-2.8 用平台音色生成 8–15 秒样本，约 ¥0.11/次。**不要用真人的克隆音色**给 AI 人设配音。
 用不用音色参考由本人定。「AI的自述」没用：6 段只靠【声线】文字描述，听感也像同一个人（中位基频 113–120 Hz）。
 
 ## 二、上传到 RunningHub（靠 Chrome 文件上传）
