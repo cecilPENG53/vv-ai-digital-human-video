@@ -1,0 +1,79 @@
+{
+ "id": "aiyan-night-study",
+ "note": "「AI的自述」默认预设：2026-12-03 第一期《凌晨两点的辞职信》定稿的人物、场景、风格、声线、剪辑参数。脚本读这份；人看 references/presets.md。",
+ "series": "AI的自述",
+ "series_root": "<系列目录>",
+
+ "character": {
+  "name": "阿言",
+  "image": "<系列目录>\\assets\\images\\CHR-001_三栏设定图_v1_seedream55_A.png",
+  "prompt": "<系列目录>\\assets\\prompts\\CHR-001_三栏设定图_v1.txt",
+  "mole_check": "痣在他的左眼下（画面中他脸的右侧）；换边 = 镜像或换脸"
+ },
+ "scene": {
+  "name": "夜间书房",
+  "image": "<系列目录>\\assets\\images\\SCN-001_书房_v1_A.png",
+  "prompt": "<系列目录>\\assets\\prompts\\SCN-001_书房_v1.txt"
+ },
+ "runninghub": {
+  "canvas": "<你的 RunningHub 画布 id>",
+  "character_node": "<人物图节点 id>",
+  "scene_node": "<场景图节点 id>",
+  "verified": "2026-12-03"
+ },
+
+ "style_file": "references/style-night-study-interview.md",
+ "vars": { "角色名": "阿言", "主光侧": "画面左侧" },
+ "voice_ref": null,
+
+ "seedance": {
+  "model": "multimodal-video-seedance-2.5-global-token",
+  "resolution": "480p", "duration": 30, "ratio": "16:9", "generateAudio": true,
+  "price_per_segment_usd": 3.86, "price_per_second_usd": 0.13
+ },
+ "broll": { "resolution": "480p", "duration": 8, "generateAudio": false, "use_character_image": false },
+
+ "shot_templates": {
+  "MCU": "3/4侧脸中近景，不是正面。机位明显偏到他的左前方约40度，平视；画面里他的脸转向画面左侧，左脸占大部分，右耳几乎被挡住；他在画面右侧三分之一处，头顶被画框切掉一点，{fg}；85mm人像镜头感，浅景深",
+  "CU": "3/4侧脸近景，不是正面，脸占画面三分之一以上，左脸占大部分，右耳几乎被挡住；他在画面右侧，{fg}；浅景深",
+  "PRO": "接近侧面的近景，不是正面。他的脸朝画面左侧，左脸占大部分，右耳完全被挡住，脸的轮廓压在窗外冷色光斑上，{fg}；浅景深",
+  "M": "3/4侧脸中景，不是正面。他的脸转向画面左侧，左脸占大部分，右耳几乎被挡住，人物在画面右侧；稍远一点能看到他坐在书桌前、桌上的台灯和身后的书架，{fg}",
+  "W": "3/4侧脸的全景，不是正面。整个书桌区域入画，他只占画面一小部分，坐在画面右侧，脸转向画面左侧，{fg}",
+  "ECU-眼": "眼部特写：画面只有他的眼睛到鼻梁，左眼下方那颗小痣清楚可见，3/4侧脸角度，眼睛朝画面左侧；浅景深",
+  "ECU-手": "手部特写：他的手放在木桌面上，{action}；手下面只有木桌面，桌上没有任何东西；背景里他的脸是虚的，看不清五官；浅景深",
+  "D": "正面近景：他转过头，直接看向镜头；浅景深，焦点锁在他的眼睛上",
+  "no_fg": "画面左侧是虚化的暖色台灯光斑",
+  "light": "他靠近镜头的半边脸明显更暗，朝向采访者的半边脸被主光照亮。",
+  "gaze": {
+   "interviewer": "他的视线落在镜头左侧画外的采访者脸上，眼睛明显朝画面左侧，不看镜头。",
+   "camera": "他直视镜头，不移开视线。",
+   "away": "他的视线从采访者身上移开，眼睛仍朝画面左侧，不看镜头。"
+  },
+  "focus_lock": "焦点锁在他的眼睛上",
+  "focus_reveal": "这个镜头开头约1.5秒，画面里只有前景{obj}的边缘是清楚的，他整个人是一团模糊的暖色人影；然后他慢慢变清楚，前景的{obj}同时虚成一团暖光，之后焦点一直锁在他的眼睛上。",
+  "focus_follow": "他前倾或后靠时焦点跟着他的脸走，没有脱焦。",
+  "hand": {
+   "MCU": "手持，轻微漂浮，构图缓慢向左漂再拉回",
+   "CU": "手持近景，晃感更明显，跟着他的头部动作微调构图",
+   "PRO": "手持近景，晃感更明显",
+   "M": "手持中景，漂浮很轻",
+   "W": "手持全景，漂浮很轻",
+   "ECU-眼": "手持，轻微漂浮",
+   "ECU-手": "手持，轻微漂浮",
+   "D": "手持，他转过来时镜头轻微一顿，然后稳住",
+   "INS": "手持，极轻的漂浮"
+  }
+ },
+
+ "edit": {
+  "template": "<序幕 xumu skill 目录>\\assets\\templates\\cinematic-talk-vlog",
+  "picture_overrides": { "grade": "{ gamma: 1.04, gain: [1.03, 1.0, 0.95] }", "drift_amp": 0.0 },
+  "framings": { "A": {"w": 854, "h": 480, "x": 0, "y": 0}, "B": {"w": 768, "h": 432, "x": 52, "y": 18} },
+  "source_size": [854, 480],
+  "clip_len": 30.08,
+  "sub_clear": 0.7,
+  "title_lines": [ {"t": "{series}", "size": 112}, {"t": "一场关于"}, {"t": "{theme}", "red": true}, {"t": "{date}", "size": 52} ],
+  "bgm": { "last_used": "<系列目录>\\背景音乐参考\\1.wav", "policy": "停顿点 A 问一次本人这期用哪首；没说就用 last_used", "gain_db": -5.0 },
+  "lufs": -14.0
+ }
+}
